@@ -1,12 +1,8 @@
 #pragma once
+#include "SFML/System/Vector2.hpp"
 
 namespace quidditch {
 
-struct Point {
-    int x{0};
-    int y{0};
-
-    Point(int x = 0, int y = 0) : x(x), y(y) {}
-};
+using Point = sf::Vector2f;
 
 }
